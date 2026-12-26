@@ -105,6 +105,7 @@ Thank you.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/0100-same-tree) |
 | [1096-brace-expansion-ii](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -142,6 +143,7 @@ Thank you.
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/0100-same-tree) |
 | [1254-number-of-closed-islands](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -149,4 +151,12 @@ Thank you.
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Rishabh-star-design/complete-leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
